@@ -9,3 +9,5 @@ Very basic development server has no security or authentication features yet - o
 <img src="Demo/brain1.png" align="middle"/>
 <br>
 <img src="Demo/brain2.png" align="middle"/>
+
+This was my first ever javascript project so is very primitive. An AI-gen version made years later is brain_viewer.html, which requires no specialized server.
